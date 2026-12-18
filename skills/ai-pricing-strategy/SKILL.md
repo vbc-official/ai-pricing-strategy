@@ -1,7 +1,7 @@
 ---
 name: ai-pricing-strategy
 description: >-
-  Use when applying AI Pricing Strategy: Design tiered value-based pricing, unit margins, psychological anchoring, and discount guardrails. / Thiết kế chiến lược định giá phân tầng, biên lợi nhuận và quy tắc chiết khấu tối ưu doanh thu.
+  Use when you need to design tiered value-based pricing, unit margins, psychological anchoring, and discount guardrails | Kích hoạt khi cần thiết kế chiến lược định giá phân tầng, biên lợi nhuận và quy tắc chiết khấu tối ưu doanh thu.
 ---
 
 # AI Pricing Strategy
