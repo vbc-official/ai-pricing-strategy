@@ -1,15 +1,7 @@
 ---
 name: ai-pricing-strategy
-description: Design tiered value-based pricing, unit margins, psychological anchoring, and discount guardrails. / Thiết kế chiến lược định giá phân tầng, biên lợi nhuận và quy tắc chiết khấu tối ưu doanh thu.
-metadata:
-  title: AI Pricing Strategy
-  group: Global Bilingual
-  target_users: Founders, Product & E-commerce / Chủ doanh nghiệp, Sản phẩm, TMĐT
-  menu_categories:
-    - Business
-    - Data & Analytics
-    - E-commerce
-  version: "1.0.0"
+description: >-
+  Use when applying AI Pricing Strategy: Design tiered value-based pricing, unit margins, psychological anchoring, and discount guardrails. / Thiết kế chiến lược định giá phân tầng, biên lợi nhuận và quy tắc chiết khấu tối ưu doanh thu.
 ---
 
 # AI Pricing Strategy

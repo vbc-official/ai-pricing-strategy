@@ -7,7 +7,7 @@
     "url": "https://github.com/vbc-official"
   },
   "repository": "https://github.com/vbc-official/ai-pricing-strategy",
-  "homepage": "https://github.com/vbc-official/ai-pricing-strategy",
+  "homepage": "https://github.com/vbc-official",
   "description": "Design tiered value-based pricing, unit margins, psychological anchoring, and discount guardrails. Thiết kế chiến lược định giá phân tầng, biên lợi nhuận và quy tắc chiết khấu tối ưu doanh thu. Target: Founders, Product & E-commerce / Chủ doanh nghiệp, Sản phẩm, TMĐT.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
